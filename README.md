@@ -79,6 +79,10 @@ This curated list provides everything you need to **quickly understand, run, and
 🔹 **Is A2A another implementation of MCP?**  
 No, A2A (Agent2Agent Protocol) and MCP (Model Context Protocol) serve different purposes and are complementary. MCP standardizes how AI agents connect to external tools, data sources, and resources, facilitating seamless integration with various services. In contrast, A2A focuses on enabling direct communication and collaboration between AI agents themselves, allowing them to interact in their natural modalities. Together, MCP and A2A enhance the interoperability and functionality of AI systems by connecting agents to both external resources and to each other.
 
+## 🌐 Community Implementations
+
+*   **[OpSpawn A2A x402 Gateway](https://a2a.opspawn.com)**: A multi-chain A2A gateway with x402 payment integration. Supports Base, SKALE, and Arbitrum with 11,800+ tasks processed. [GitHub](https://github.com/opspawn)
+
 ## 📚 Resources
 * [Github: google/A2A](https://github.com/google/A2A)
 * [Official A2A Documentation](https://google.github.io/A2A)
