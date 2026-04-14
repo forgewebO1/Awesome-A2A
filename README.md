@@ -10,6 +10,8 @@
   </p>
 </div>
 
+
+- [Ambr](https://github.com/AmbrAgent) — Production A2A agent for Ricardian Contracts. AI-powered legal contract management with automated validation and enforcement.
 ## Overview
 
 🔥 **Agent2Agent (A2A) Protocol** is an open standard by Google that enables seamless communication and interoperability between AI agents built on different frameworks or by different vendors. It allows agents to discover each other, negotiate interaction methods, and collaborate on tasks efficiently.  
