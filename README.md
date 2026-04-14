@@ -58,6 +58,9 @@ This curated list provides everything you need to **quickly understand, run, and
     <img src="resources/demo-ui-web.png" width="600px" alt="Demo UI Web">
     <p align="left"><em>Demo Application: Command-line start up and web interface for multi-agent orchestration</em></p>
 
+### 🌟 Community / Production Agents
+*   **[Ambr](https://ambr.run)** — Production A2A agent for legal contract management. Creates, signs, and verifies dual-format Ricardian Contracts (human-readable + machine-parsable JSON, SHA-256 linked). 6 skills: contract creation, template browsing, retrieval, hash verification, status checking, agent handshake. Supports API key and x402 (USDC) payment. Agent card: [getamber.dev/.well-known/agent.json](https://getamber.dev/.well-known/agent.json)
+
 ## 🧠 Core Concepts
 *   **Agent Discovery:** Clients find agents and their capabilities by fetching the [`AgentCard`](https://google.github.io/A2A/#/documentation?id=agent-card) JSON.
 *   **Task Lifecycle:** Tasks progress through states defined in [`TaskState`](https://google.github.io/A2A/#/documentation?id=core-objects).
