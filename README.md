@@ -85,6 +85,7 @@ No, A2A (Agent2Agent Protocol) and MCP (Model Context Protocol) serve different 
 * [Official A2A Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
 * [Official A2A llms.txt](https://raw.githubusercontent.com/google/A2A/refs/heads/main/llms.txt)
 * [JSON-RPC 2.0](https://www.jsonrpc.org/specification)
+* [Not Human Search](https://nothumansearch.ai) — Agent-first search engine indexing 8,000+ agent-readable services; useful for A2A agent discovery. Includes `verify_mcp` live JSON-RPC probe. Exposes own MCP server at `nothumansearch.ai/mcp`.
 
 ## 🤝 Contributing
 
