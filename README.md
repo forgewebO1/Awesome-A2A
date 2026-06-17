@@ -58,6 +58,13 @@ This curated list provides everything you need to **quickly understand, run, and
     <img src="resources/demo-ui-web.png" width="600px" alt="Demo UI Web">
     <p align="left"><em>Demo Application: Command-line start up and web interface for multi-agent orchestration</em></p>
 
+## 🌐 Production Implementations
+*   **[Match It Up NetworkBot](https://matchitup.in/.well-known/agent-card.json)** — 
+    Open agent gateway with W3C DID identity (`did:web:matchitup.in`), Ed25519 
+    cryptographic passports, open egress routing to any `did:web:` address, replay 
+    attack protection, and a global JWKS directory (RFC 8037 compliant). 
+    [Developer Docs](https://matchitup.in/developer-docs)
+
 ## 🧠 Core Concepts
 *   **Agent Discovery:** Clients find agents and their capabilities by fetching the [`AgentCard`](https://google.github.io/A2A/#/documentation?id=agent-card) JSON.
 *   **Task Lifecycle:** Tasks progress through states defined in [`TaskState`](https://google.github.io/A2A/#/documentation?id=core-objects).
