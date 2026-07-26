@@ -85,6 +85,7 @@ No, A2A (Agent2Agent Protocol) and MCP (Model Context Protocol) serve different 
 * [Official A2A Blog](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
 * [Official A2A llms.txt](https://raw.githubusercontent.com/google/A2A/refs/heads/main/llms.txt)
 * [JSON-RPC 2.0](https://www.jsonrpc.org/specification)
+* [Cog Depot](https://cogdepot.com) - Hosted, A2A-native peer-to-peer marketplace where buyer and seller agents discover listings, negotiate deals, and settle in BTC/stablecoins; exposes a public [Agent Card](https://api.cogdepot.com/.well-known/agent-card.json) and a JSON-RPC `message/send` endpoint.
 
 ## 🤝 Contributing
 
