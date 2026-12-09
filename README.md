@@ -96,7 +96,4 @@ We welcome contributions! Please read the [CONTRIBUTING.md](CONTRIBUTING.md) fil
 
 For the latest updates on Awesome-A2A and related resources, follow us on Twitter: [@aidev_community](https://x.com/aidev_community)
 
-
-
-
-
+- [x402.fored.id](https://x402.fored.id) - 242 pay-per-request developer, DevOps, security, and OSINT APIs settled in Base USDC via x402, with MCP (`/mcp`) and Tempo MPP (`PAY.md`) support.
