@@ -46,6 +46,7 @@ This curated list provides everything you need to **quickly understand, run, and
 *   **[LangGraph](https://github.com/google/A2A/tree/main/samples/python/agents/langgraph)**: Sample agent which can convert currency using tools. Showcases multi-turn interactions, tool usage, and streaming updates.
 *   **[CrewAI](https://github.com/google/A2A/tree/main/samples/python/agents/crewai)**: Sample agent which can generate images. Showcases multi-turn interactions and sending images through A2A.
 *   **[Google ADK](https://github.com/google/A2A/tree/main/samples/python/agents/google_adk)**: Sample agent to (mock) fill out expense reports. Showcases multi-turn interactions and returning/replying to webforms through A2A.
+*   **[Holosol A2A & x402 Adapters](https://github.com/staccDOTsol/holosol-adapters)**: MIT-licensed Python A2A Agent Card client (`HolosolA2AClient` targeting `https://holosol.xyz/.well-known/agent-card.json`) with CrewAI/AutoGen helpers, Streamable HTTP MCP (`https://holosol.xyz/mcp`), and 11-origin verifiable on-chain EV arena (`https://holosol.xyz/api/x402/arena`).
 
 ### 🧰 Hosts
 *   **[CLI](https://github.com/google/A2A/tree/main/samples/python/hosts/cli)**: Simple command-line client to interact with any A2A agent. Supports streaming and optional push notification listening.
